@@ -839,6 +839,19 @@
 
         <div class="events">
             <div class="event-card reveal">
+                <div class="icon">💍</div>
+                <h3>Cununia Civilă</h3>
+                <p><strong>Data:</strong> 24 Iulie 2027</p>
+                <p><strong>Ora:</strong> 13:00</p>
+                <p><strong>Locație:</strong> Casa Căsătoriilor Iași</p>
+                <p>Iași</p>
+                <a class="btn btn--soft" target="_blank" rel="noopener"
+                   href="https://maps.google.com/?q=Casa+Casatoriilor+Iasi">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Vezi pe hartă
+                </a>
+            </div>
+            <div class="event-card reveal">
                 <div class="icon">⛪</div>
                 <h3>Ceremonia Religioasă</h3>
                 <p><strong>Data:</strong> 24 Iulie 2027</p>
@@ -1100,14 +1113,14 @@
         // Google Calendar link
         const gcalLink = document.getElementById('gcalLink');
         if (gcalLink) {
-            const gStart = new Date('2027-07-24T15:00:00');
+            const gStart = new Date('2027-07-24T13:00:00');
             const gEnd = new Date('2027-07-25T04:00:00');
             const fmt = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
             const params = new URLSearchParams({
                 action: 'TEMPLATE',
                 text: 'Nunta – Elena & Alexandru',
                 dates: `${fmt(gStart)}/${fmt(gEnd)}`,
-                details: 'Ceremonia religioasă: 15:00 — Biserica Banu, Strada Lăpușneanu, Iași\nPetrecerea: 19:00 — Hotel Unirea, Sala Cuza, Iași',
+                details: 'Cununia civilă: 13:00 — Casa Căsătoriilor, Iași\nCeremonia religioasă: 15:00 — Biserica Banu, Strada Lăpușneanu, Iași\nPetrecerea: 19:00 — Hotel Unirea, Sala Cuza, Iași',
                 location: 'Iași, România'
             });
             gcalLink.href = `https://calendar.google.com/calendar/render?${params.toString()}`;
@@ -1125,10 +1138,10 @@
                     'BEGIN:VEVENT',
                     `UID:nunta-${stamp}@elena-alexandru`,
                     `DTSTAMP:${stamp}`,
-                    'DTSTART:20270724T120000Z',
+                    'DTSTART:20270724T100000Z',
                     'DTEND:20270725T010000Z',
                     'SUMMARY:Nunta – Elena & Alexandru',
-                    'DESCRIPTION:Ceremonia religioasă: 15:00 — Biserica Banu\\, Strada Lăpușneanu\\, Iași\\nPetrecerea: 19:00 — Hotel Unirea\\, Sala Cuza\\, Iași',
+                    'DESCRIPTION:Cununia civilă: 13:00 — Casa Căsătoriilor\\, Iași\\nCeremonia religioasă: 15:00 — Biserica Banu\\, Strada Lăpușneanu\\, Iași\\nPetrecerea: 19:00 — Hotel Unirea\\, Sala Cuza\\, Iași',
                     'LOCATION:Iași\\, România',
                     'END:VEVENT',
                     'END:VCALENDAR'
